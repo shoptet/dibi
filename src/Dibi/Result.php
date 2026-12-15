@@ -531,7 +531,7 @@ class Result implements IDataSource
 				$row[$key] = $this->getResultDriver()->unescapeBinary($value);
 
 			} elseif ($type === Type::JSON) {
-				$row[$key] = json_decode($value);
+				$row[$key] = json_decode($value, true);
 
 			} else {
 				$row[$key] = $value;
